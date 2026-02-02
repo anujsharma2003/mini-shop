@@ -1,0 +1,14 @@
+.headerWarpper {
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e5e5e5;
+}
+.imgWrapper{
+    height: 75px;
+    border-radius: 5px;
+    cursor: pointer;
+}
